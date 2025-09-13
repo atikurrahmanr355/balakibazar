@@ -41,6 +41,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    color: rgb(35, 139, 9);
+    font-weight: bold;
 }
 i{
     color: rgb(15, 139, 67);

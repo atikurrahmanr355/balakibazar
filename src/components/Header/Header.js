@@ -11,7 +11,6 @@ const Header = () =>{
                 <img src={logo} alt="" />
            </div>
            <NavigationBar></NavigationBar>
-           <Search></Search>
         </div>
     );
 };

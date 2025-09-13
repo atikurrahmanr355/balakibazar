@@ -2,12 +2,13 @@ import React from 'react';
 import './Search.css';
 
 
-const Search = () => {
+const Search = (props) => {
+    const cart = props.cart;
     return (
         <div className='search'>
             <div>
                 <input className='search-item' type="search" placeholder='Type here to search' /> 
-                <button className='buttons' type="submit">Search</button>
+                <i className="fa-solid fa-cart-shopping main-cart"></i> <span className="itemCount">{cart.length}</span> 
             </div>
         </div>
     );

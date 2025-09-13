@@ -27,3 +27,11 @@
     outline: none; 
     cursor: pointer;
 }
+.main-cart{
+    color: whitesmoke;
+    font-size: 30px;
+}
+.itemCount{
+    color: yellowgreen;
+    font-size: 25px;
+}
