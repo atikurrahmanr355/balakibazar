@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.search{
+    height: 80px;
+    background-color: rgb(65, 45, 83);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-item{
+    height: 40px;
+    width: 1000px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    margin-right: 10px;
+    padding-left: 10px;
+}
+.buttons{
+    height: 40px;
+    width: 150px;
+    border: none;
+    border-radius: 10px;
+    outline: none; 
+    cursor: pointer;
+}

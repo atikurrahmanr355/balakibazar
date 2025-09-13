@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.cart{
+    margin-top: 5px;
+    height: 300px;
+    border-bottom: 1px solid lightgray;
+    /* display: flex; */
+}
+.cart .img img{
+    margin-right: 20px;
+    height: 300px;
+    width: 300px;
+    float: left;
+}
+.common{
+    margin-bottom: 20px;
+}
+.button{
+    height: 25px;
+    width: 200px;
+    margin-top: 20px;
+    background-color: rgb(187, 240, 82);
+    cursor: pointer;
+    border:1px solid rgb(44, 39, 39);
+    font-weight: bold;
+}
+.details{
+    display: flex;
+}
+.priceColor{
+    color:red;
+}
+.detail1{
+    width: 300px;
+}
+.detail2{
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+i{
+    color: rgb(15, 139, 67);
+}
